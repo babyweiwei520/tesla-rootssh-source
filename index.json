@@ -1,0 +1,63 @@
+{
+  "schema": "tesla-appstore-index/v2",
+  "repo": {
+    "id": "rootssh",
+    "name": "RootSSH v1.1.11 车机侧",
+    "maintainer": "babyweiwei520",
+    "homepage": "https://github.com/babyweiwei520/tesla-rootssh-source",
+    "updated_at": "2027-01-01T02:30:00Z"
+  },
+  "packages": [
+    {
+      "app_id": "tesla.rootssh",
+      "name": "RootSSH 车机侧守护",
+      "launcher_title_ascii": "RootSSH",
+      "summary": "对齐 tesla-rootssh v1.1.11 的车机侧伴随守护：幂等守护已安装的 EAP keepalive 常驻与 fixip.sh 自启钩子；内置 v1.1.11 车机侧脚本与引擎参考包。不重新打二进制库补丁。",
+      "category": "tools",
+      "type": "webapp",
+      "surfaces": ["dock", "switch"],
+      "switch_meta": {
+        "title": "RootSSH 车机侧守护",
+        "subtitle_on": "EAP keepalive 与自启钩子守护中",
+        "subtitle_off": "车机侧守护已暂停",
+        "default_enabled": true,
+        "keep_service_on_switch_off": true
+      },
+      "version": "1.1.11",
+      "glyph": "RS",
+      "color": "linear-gradient(135deg,#0ea5e9,#22c55e)",
+      "icon_url": "https://raw.githubusercontent.com/babyweiwei520/tesla-rootssh-source/main/icons/tesla.rootssh.png",
+      "package_url": "https://raw.githubusercontent.com/babyweiwei520/tesla-rootssh-source/main/pkgs/tesla.rootssh-1.1.11.tpkg.tar.gz",
+      "sha256": "57802e245180857eeeb5fff93f15533c702af09f3db3ee79c3a6469053327777",
+      "size_bytes": 158324,
+      "min_os_arch": "x86_64",
+      "max_glibc": "2.34",
+      "min_store_version": "",
+      "permission_level": "L4",
+      "permissions": [
+        "net.internet",
+        "vehicle.bridge_9010",
+        "fs.usb_media",
+        "fs.persistent_rw",
+        "host.root_exec",
+        "host.companion_service",
+        "drive.allow_in_drive"
+      ],
+      "runtime": {
+        "allow_in_drive": true,
+        "network_mode": "internet",
+        "allowed_domains": [],
+        "cgroup_memory_mb": 512
+      },
+      "compatibility": {
+        "platforms": ["infoz"],
+        "fw_min": "2024.14",
+        "fw_max": "",
+        "min_chromium": 100,
+        "vehicles": ["3", "y", "s", "x", "ct"],
+        "orientations": ["landscape"]
+      },
+      "changelog": "v1.1.11：对齐上游 tesla-rootssh v1.1.11 车机侧脚本；守护已安装的 EAP keepalive 与 fixip 自启钩子，缺失模块静默不动作；内置 v1.1.11 脚本与引擎参考包。"
+    }
+  ]
+}
